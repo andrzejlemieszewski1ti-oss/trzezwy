@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Tablice JS</title>
+</head>
+<body onload="pokaz()">
+    <h2>1. Pierwsza pozycja:</h2>
+    <div id="wynik1"></div>
+    <h2>2. Liczba elementów tablicy:</h2>
+    <div id="wynik2"></div>
+    <h2>3. Pierwsza i druga pozycja:</h2>
+    <div id="wynik3"></div>
+    <h2>4. Wszystkie elementy w osobnych liniach:</h2>
+    <div id="wynik4"></div>
+    <script>
+        let tablica = ["mąka", "trawka", "kokos", "proszek"];
+        function pokaz(){
+            document.getElementById("wynik1").innerHTML = tablica[0];
+            document.getElementById("wynik2").innerHTML = tablica.length;
+            document.getElementById("wynik3").innerHTML = tablica[0] + ", " + tablica[1];
+            let tekst = "";
+            for(let i = 0; i < tablica.length; i++){
+                tekst += (i + 1) + ". " + tablica[i] + "<br>";
+            }
+            document.getElementById("wynik4").innerHTML = tekst;
+        }
+    </script>
+</body>
+</html>
